@@ -1,0 +1,27 @@
+{
+  "name": "opus-growth-meta-ads",
+  "displayName": "Meta Ads by OG: Facebook & Instagram Ads",
+  "version": "0.1.5",
+  "description": "Connect your Meta ad account and run Facebook Ads and Instagram ads from Claude: create campaigns, ad sets and ads, manage budgets, audiences and creatives, get live performance reports by age, country and placement, see where ads cost more or were rejected, and check your Meta Pixel. New campaigns start paused, and account changes show a preview first.",
+  "author": {
+    "name": "Opus Growth",
+    "url": "https://opus-growth.com"
+  },
+  "homepage": "https://opus-growth.com",
+  "repository": "https://github.com/opusgrowth/opus-growth-ads-plugins",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://opus-growth.com/legal/privacy/",
+  "termsOfServiceUrl": "https://opus-growth.com/legal/terms/",
+  "documentationUrl": "https://platform.opus-growth.com/docs",
+  "supportUrl": "https://opus-growth.com/legal/contact/",
+  "keywords": [
+    "meta-ads",
+    "facebook-ads",
+    "instagram-ads",
+    "meta-ads-manager",
+    "facebook-advertising",
+    "social-ads",
+    "ppc"
+  ]
+}
