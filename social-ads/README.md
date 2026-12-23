@@ -8,7 +8,15 @@ This connection is limited to Meta Ads (Facebook and Instagram), TikTok Ads, Lin
 
 Remote MCP server: `https://mcp.opus-growth.com/mcp/social-ads` (OAuth sign-in with your Opus Growth account).
 
-Changes in your accounts are shown as a preview by default and apply only when confirmed. Depending on the platform and when you ask for it, the plugin can delete or archive campaigns and ads, send conversion events and upload customer lists.
+## What the tools can do
+
+What its tools can do in your name, when you ask:
+- Publish and spend: create and enable campaigns and ads, raise budgets, publish or edit LinkedIn Company Page posts, create Reddit posts and Pinterest boards, and change Pins. Active ads spend money from your ad accounts.
+- Delete: campaigns, ad sets, ads, audiences, LinkedIn page posts, Pins, Pinterest boards, and Reddit creatives and catalog products. Pinterest campaigns are archived.
+- Send: conversion events and customer lists to the ad platforms, TikTok welcome messages for ads, Pinterest notifications to your own account, Reddit requests to delete a person's ad data, media uploads, and support reports.
+- Change access: choose which ad accounts Opus Growth may use, invite, change or remove people and partners in your Pinterest business, and share TikTok audiences within your Business Center.
+
+Changes in your ad accounts are shown as a preview by default and apply only when confirmed.
 
 ## Example requests
 

@@ -1,7 +1,7 @@
 {
   "name": "opus-growth-google-ads",
   "displayName": "OG for Google Ads: Manage, Audit & Report",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Manage your live Google Ads account in plain words. Audit the account, see which search terms waste budget, add negative keywords, create campaigns and ads, change budgets and bids, research keywords and check conversion tracking. New campaigns start paused, and account changes show a preview first.",
   "author": {
     "name": "Opus Growth",

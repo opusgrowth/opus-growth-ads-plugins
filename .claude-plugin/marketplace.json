@@ -9,21 +9,21 @@
       "name": "opus-growth-google-ads",
       "displayName": "OG for Google Ads: Manage, Audit & Report",
       "source": "./google-ads",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "description": "Manage your live Google Ads account in plain words. Audit the account, see which search terms waste budget, add negative keywords, create campaigns and ads, change budgets and bids, research keywords and check conversion tracking. New campaigns start paused, and account changes show a preview first."
     },
     {
       "name": "opus-growth-meta-ads",
       "displayName": "Meta Ads by OG: Facebook & Instagram Ads",
       "source": "./meta-ads",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "description": "Connect your Meta ad account and run Facebook Ads and Instagram ads from Claude: create campaigns, ad sets and ads, manage budgets, audiences and creatives, get live performance reports by age, country and placement, see where ads cost more or were rejected, and check your Meta Pixel. New campaigns start paused, and account changes show a preview first."
     },
     {
       "name": "opus-growth-social-ads",
       "displayName": "Social Ads by OG: TikTok, LinkedIn, Meta, Snapchat, Pinterest & Reddit Ads",
       "source": "./social-ads",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "description": "Create, manage and report on TikTok Ads, LinkedIn Ads, Meta Ads (Facebook Ads and Instagram ads), Snapchat Ads, Pinterest Ads and Reddit Ads in Claude, on your live accounts: campaigns, budgets, rejected ads, pixels and paid social reports across platforms. New campaigns start paused or, on LinkedIn, as drafts, and account changes show a preview first."
     }
   ]

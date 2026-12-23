@@ -8,7 +8,17 @@ This connection is limited to Google Ads accounts. It signs in to the same Opus 
 
 Remote MCP server: `https://mcp.opus-growth.com/mcp/google-ads` (OAuth sign-in with your Opus Growth account).
 
-Changes in your account are shown as a preview by default and apply only when confirmed. When you ask for it, the plugin can delete campaigns and ads and send conversion data to Google Ads. The click fraud report works only after you add the Opus Growth tag to your website; the tag records ad clicks.
+## What the tools can do
+
+What its tools can do in your name, when you ask:
+- Publish and spend: create and enable campaigns, ads and lead forms, raise budgets and bids, start experiments, and apply Google's recommendations. Enabled ads spend money from your Google Ads account.
+- Delete: campaigns, ad groups, ads, keywords, negative keywords and extensions. Google can't restore a removed campaign, ad group or ad.
+- Send: offline conversions and conversion corrections to Google Ads, images you give it to a public web address for use in ads, and a support report to Opus Growth.
+- Change access: choose which ad accounts Opus Growth may use, and create a client account under your manager account.
+
+Changes in your ad accounts are shown as a preview by default and apply only when confirmed.
+
+The click fraud report works only after you add the Opus Growth tag to your website; the tag records ad clicks.
 
 ## Example requests
 

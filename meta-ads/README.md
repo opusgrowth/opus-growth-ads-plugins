@@ -8,7 +8,15 @@ This connection is limited to Meta Ads accounts (Facebook and Instagram). It sig
 
 Remote MCP server: `https://mcp.opus-growth.com/mcp/meta-ads` (OAuth sign-in with your Opus Growth account).
 
-Changes in your account are shown as a preview by default and apply only when confirmed. When you ask for it, the plugin can delete campaigns, ads and audiences and send conversion events to Meta.
+## What the tools can do
+
+What its tools can do in your name, when you ask:
+- Publish and spend: create and enable campaigns, ad sets and ads for your Facebook Page and Instagram account, create lead forms on your Page, and raise budgets. Active ads spend money from your Meta ad account.
+- Delete: campaigns, ad sets, ads and audiences, permanently.
+- Send: conversion events to Meta, images and videos to your ad account, and a support report to Opus Growth.
+- Change access: choose which ad accounts Opus Growth may use.
+
+Changes in your ad accounts are shown as a preview by default and apply only when confirmed.
 
 ## Example requests
 
