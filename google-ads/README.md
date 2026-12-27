@@ -1,4 +1,4 @@
-# OG for Google Ads: Manage, Audit & Report
+# Opus Growth for Google Ads: Manage, Audit & Report
 
 Manage your live Google Ads account in plain words. Audit the account, see which search terms waste budget, add negative keywords, create campaigns and ads, change budgets and bids, research keywords and check conversion tracking. New campaigns start paused, and account changes show a preview first.
 
