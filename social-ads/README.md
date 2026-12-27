@@ -1,4 +1,4 @@
-# Social Ads by OG: TikTok, LinkedIn, Meta, Snapchat, Pinterest & Reddit Ads
+# Opus Growth Social Ads: TikTok, LinkedIn, Meta, Snapchat, Pinterest & Reddit Ads
 
 Create, manage and report on TikTok Ads, LinkedIn Ads, Meta Ads (Facebook Ads and Instagram ads), Snapchat Ads, Pinterest Ads and Reddit Ads in Claude, on your live accounts: campaigns, budgets, rejected ads, pixels and paid social reports across platforms. New campaigns start paused or, on LinkedIn, as drafts, and account changes show a preview first.
 

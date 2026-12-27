@@ -1,4 +1,4 @@
-# Meta Ads by OG: Facebook & Instagram Ads
+# Opus Growth for Meta Ads: Facebook & Instagram Ads
 
 Connect your Meta ad account and run Facebook Ads and Instagram ads from Claude: create campaigns, ad sets and ads, manage budgets, audiences and creatives, get live performance reports by age, country and placement, see where ads cost more or were rejected, and check your Meta Pixel. New campaigns start paused, and account changes show a preview first.
 
